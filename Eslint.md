@@ -1,7 +1,7 @@
 **Запуск eslint**
 
-`npx eslint .`
+        npx eslint .
 
 **Исправление ошибок**
 
-`npx eslint . --fix`
+        npx eslint . --fix
