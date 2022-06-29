@@ -13,3 +13,7 @@
 **Перезапуск mongodb**
 
     sudo service mongod restart
+
+**Проверка статуса mongodb**
+
+    sudo service mongod status
