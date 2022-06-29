@@ -1,7 +1,3 @@
-**Запуск eslint**
-
-    npx eslint .
-
 **Запуск mongodb**
 
     sudo service mongod start
